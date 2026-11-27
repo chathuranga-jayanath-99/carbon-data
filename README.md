@@ -1,3 +1,6 @@
+> ## ⚠️ Deprecation Notice
+> This repository is no longer actively maintained or updated. The data services components are now maintained in the [wso2/product-integrator-mi](https://github.com/wso2/product-integrator-mi) repository.
+
 # carbon-data
 
 ---
